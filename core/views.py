@@ -7,7 +7,7 @@ from django.http import Http404
 from django.contrib.auth.decorators import login_required
 from django.db import IntegrityError
 from django.db.models import Q
-from .forms import LoginForm, CadastroUsuarioForm, CadastroInstituicaoForm
+from .forms import LoginForm, CadastroUsuarioForm, CadastroInstituicaoForm, AgendamentoForm
 
 def login(request):
     form = LoginForm(
@@ -210,10 +210,6 @@ def perfil_animal(request, animal_id):
     )
 
 
-
-
-
-
 @login_required(login_url='login')
 def agendar_visita(request, animal_id):
     animal = Animal.objects.filter(id=animal_id).first()
@@ -221,49 +217,49 @@ def agendar_visita(request, animal_id):
     if animal is None:
         raise Http404("Animal não encontrado.")
 
+    form = AgendamentoForm(request.POST or None)
+
     if request.method == 'POST':
-        data = request.POST.get('data')
-        periodo = request.POST.get('periodo')
+        if form.is_valid():
+            data = form.cleaned_data['data']
+            periodo = form.cleaned_data['periodo']
+            telefone = form.cleaned_data['telefone']
+            mensagem = form.cleaned_data['mensagem']
 
-        if periodo == 'manha':
-            horario = '10:00'
-        elif periodo == 'tarde':
-            horario = '15:00'
-        else:
-            messages.error(request, 'Selecione um período válido.')
-            return render(
-                request,
-                'core/agendar_visitas.html',
-                {'animal': animal}
-            )
+            if periodo == 'manha':
+                horario = '10:00'
+            else:
+                horario = '15:00'
 
-        try:
-            agendamento = Agendamento.objects.create(
-                usuario=request.user,
-                animal=animal,
-                data=data,
-                horario=horario
-            )
-        except Exception:
-            messages.error(
-                request,
-                'Não foi possível realizar o agendamento. Verifique a data e o horário.'
-            )
-            return render(
-                request,
-                'core/agendar_visitas.html',
-                {'animal': animal}
-            )
+            try:
+                agendamento = Agendamento.objects.create(
+                    usuario=request.user,
+                    animal=animal,
+                    data=data,
+                    horario=horario,
+                    telefone=telefone,
+                    mensagem=mensagem
+                )
+            except Exception:
+                messages.error(
+                    request,
+                    'Não foi possível realizar o agendamento. Verifique a data e o horário.'
+                )
+                return render(
+                    request,
+                    'core/agendar_visitas.html',
+                    {'animal': animal, 'form': form}
+                )
 
-        return redirect(
-            'agend_completo',
-            agendamento_id=agendamento.id
-        )
+            return redirect(
+                'agend_completo',
+                agendamento_id=agendamento.id
+            )
 
     return render(
         request,
         'core/agendar_visitas.html',
-        {'animal': animal}
+        {'animal': animal, 'form': form}
     )
 
 

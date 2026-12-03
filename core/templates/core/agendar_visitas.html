@@ -33,14 +33,58 @@
       <form id="schedule-form" method="post">
         {% csrf_token %}
         <div class="form-grid">
-          <div class="field field-wide"><label for="full-name">Nome completo <span>*</span></label><input id="full-name" name="nome" type="text" autocomplete="name" required placeholder="Digite seu nome completo"></div>
-          <div class="field"><label for="email">E-mail <span>*</span></label><input id="email" name="email" type="email" autocomplete="email" required placeholder="voce@exemplo.com"></div>
-          <div class="field"><label for="phone">Telefone/WhatsApp <span>*</span></label><input id="phone" name="telefone" type="tel" autocomplete="tel" required placeholder="(00) 00000-0000"></div>
-          <div class="field"><label for="preferred-date">Data desejada <span>*</span></label><input id="preferred-date" name="data" type="date" required></div>
-          <div class="field"><label for="preferred-time">Período preferido <span>*</span></label><select id="preferred-time" name="periodo" required><option value="">Selecione um período</option><option value="manha">Manhã (8h às 12h)</option><option value="tarde">Tarde (13h às 17h)</option></select></div>
-          <div class="field field-wide"><label for="message">Mensagem para a ONG <small>(opcional)</small></label><textarea id="message" name="mensagem" rows="4" placeholder="Conte um pouco sobre você ou tire uma dúvida..."></textarea></div>
+          <div class="field field-wide">
+              <label for="full-name">Nome completo</label>
+              <input
+                  id="full-name"
+                  type="text"
+                  value="{{ request.user.nome }}"
+                  readonly
+              >
+          </div>
+          <div class="field">
+                <label for="email">E-mail</label>
+                <input
+                    id="email"
+                    type="email"
+                    value="{{ request.user.email }}"
+                    readonly
+                >
+            </div>
+            <div class="field">
+                <label for="phone">Telefone/WhatsApp <span>*</span></label>
+                <input id="phone" name="telefone" type="tel" autocomplete="tel" placeholder="(00) 00000-0000">
+                <div class="consent-error">
+                  {{ form.telefone.errors }}
+                </div>
+            </div>
+            <div class="field">
+                <label for="preferred-date">Data desejada <span>*</span></label>
+                <input id="preferred-date" name="data" type="date">
+                <div class="consent-error">
+                    {{ form.data.errors }}
+                </div>
+            </div>
+          <div class="field">
+              <label for="preferred-time">Período preferido <span>*</span></label>
+              <select id="preferred-time" name="periodo">
+                  <option value="">Selecione um período</option>
+                  <option value="manha">Manhã (8h às 12h)</option>
+                  <option value="tarde">Tarde (13h às 17h)</option>
+              </select>
+              <div class="consent-error">
+                 {{ form.periodo.errors }}
+              </div>
+          </div>
+          <div class="field field-wide">
+              <label for="message">Mensagem para a ONG <small>(opcional)</small></label>
+              <textarea id="message" name="mensagem" rows="4" placeholder="Conte um pouco sobre você ou tire uma dúvida..."></textarea>
+          </div>
         </div>
-        <label class="consent"><input type="checkbox" name="consentimento" required><span>Estou ciente de que esta é uma solicitação e aguardo a confirmação da ONG.</span></label>
+        <label class="consent"><input type="checkbox" name="consentimento"><span>Estou ciente de que esta é uma solicitação e aguardo a confirmação da ONG.</span></label> 
+        <div class="consent-error">
+            {{ form.consentimento.errors }}
+        </div>
         <button class="visit-submit" type="submit"><span>Enviar solicitação</span><span aria-hidden="true">→</span></button>
         <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
         <p class="privacy-note">Seus dados devem ser usados somente para entrar em contato sobre esta visita.</p>
