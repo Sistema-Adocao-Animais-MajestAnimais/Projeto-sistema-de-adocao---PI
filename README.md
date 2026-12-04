@@ -56,8 +56,6 @@ O projeto encontra-se em sua etapa de conclusão, com desenvolvimento das funcio
 
 ---
 
----
-
 ## ✨ Funcionalidades
 
 O MajestAnimais reúne funcionalidades destinadas aos usuários e às instituições de proteção animal.
@@ -101,6 +99,68 @@ O MajestAnimais reúne funcionalidades destinadas aos usuários e às instituiç
 - Acompanhamento de informações importantes para os usuários.
 
 ---
+
+## 🖥️ Demonstração da Aplicação
+
+Nesta seção serão apresentadas capturas de tela das principais interfaces do MajestAnimais, demonstrando a organização visual e o funcionamento das funcionalidades desenvolvidas.
+
+As imagens serão organizadas de acordo com as principais áreas do sistema:
+
+- Página inicial.
+- Tela de login.
+- Cadastro de usuário.
+- Pesquisa de animais.
+- Pesquisa de instituições.
+- Perfil do animal.
+- Perfil da instituição.
+- Agendamento de visitas.
+- Sistema de mensagens.
+- Notificações.
+
+---
+---
+
+## 🛠️ Tecnologias Utilizadas
+
+As tecnologias utilizadas no desenvolvimento do MajestAnimais foram:
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+</p>
+
+---
+
+
+## 💻 Pré-requisitos
+
+Para executar o projeto localmente, é necessário possuir:
+
+- Python 3.11 ou superior.
+- Git instalado.
+- Visual Studio Code ou outro editor de código.
+- Navegador web.
+- Terminal ou PowerShell.
+
+---
+
+## ⚙️ Instalação e Configuração
+
+Siga as etapas abaixo para obter e configurar o projeto em sua máquina.
+
+### 1. Clonar o repositório
+
+Abra o terminal e execute:
+
+```bash
+git clone https://github.com/guilherme-elias-39/Projeto-sistema-de-adocao---PI.git
+
 
 
 🖥️ Demonstração da Aplicação
