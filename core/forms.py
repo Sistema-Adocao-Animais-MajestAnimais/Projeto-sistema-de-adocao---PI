@@ -197,8 +197,18 @@ class AgendamentoForm(forms.Form):
 
 
 class PerfilUsuarioForm(forms.Form):
-    nome = forms.CharField(max_length=150)
-    email = forms.EmailField()
+    nome = forms.CharField(
+    max_length=150,
+    error_messages={
+        'required': 'Este campo é obrigatório.'
+        }
+    )
+
+    email = forms.EmailField(
+        error_messages={
+            'required': 'Este campo é obrigatório.'
+        }
+    )
 
     def __init__(self, *args, **kwargs):
         self.usuario = kwargs.pop('usuario', None)

@@ -388,6 +388,19 @@
     color: var(--profile-green);
 }
 
+.consent-error ul.errorlist {
+    list-style: none;
+    margin: 8px 0 16px 6px;
+    padding: 0;
+}
+
+.consent-error ul.errorlist li {
+    list-style: none;
+    color: #b33b36;
+    font-size: 0.87rem;
+    font-weight: 400;
+}
+
 /* AVISOS */
 
 .profile-feedback {

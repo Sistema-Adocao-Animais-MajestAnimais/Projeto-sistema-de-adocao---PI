@@ -7,7 +7,7 @@ from django.http import Http404
 from django.contrib.auth.decorators import login_required
 from django.db import IntegrityError
 from django.db.models import Q
-from .forms import LoginForm, CadastroUsuarioForm, CadastroInstituicaoForm, AgendamentoForm
+from .forms import LoginForm, CadastroUsuarioForm, CadastroInstituicaoForm, AgendamentoForm, PerfilUsuarioForm
 
 def login(request):
     form = LoginForm(
@@ -297,27 +297,31 @@ def mensagens(request):
 
 
 @login_required
-def perfil_usuario(request): #usuario atent, vizualize e altere o perfil
+def perfil_usuario(request):
+    usuario = request.user
 
-    usuario = request.user #objeto correspondente ao usuário autenticado
+    form = PerfilUsuarioForm(
+        request.POST or None,
+        usuario=usuario,
+        initial={
+            'nome': usuario.nome,
+            'email': usuario.email
+        }
+    )
+
     mensagem = ''
 
     if request.method == 'POST':
-        nome = request.POST.get('nome')
-        email = request.POST.get('email')
-
-        if not nome or not email:
-            mensagem = 'Preencha todos os campos obrigatórios.'
-
-        else:
-            usuario.nome = nome
-            usuario.email = email
+        if form.is_valid():
+            usuario.nome = form.cleaned_data['nome']
+            usuario.email = form.cleaned_data['email']
             usuario.save()
 
             mensagem = 'Dados atualizados com sucesso!'
 
     return render(request, 'core/perfil_usuario.html', {
         'usuario': usuario,
+        'form': form,
         'mensagem': mensagem,
     })
 

@@ -94,8 +94,8 @@ document.addEventListener("DOMContentLoaded", function () {
     /*
      * FORMULÁRIO DE DADOS
      *
-     * Nesta versão, o formulário valida os campos
-     * no navegador, mas não salva os dados no Django.
+     * O processamento e o salvamento dos dados
+     * são realizados pelo backend Django.
      */
 
     if (profileForm) {
