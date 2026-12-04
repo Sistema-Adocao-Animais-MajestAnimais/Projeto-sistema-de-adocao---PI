@@ -79,7 +79,110 @@ Login: permite que usuários cadastrados acessem a plataforma por meio de suas c
 Notificações: permite que os usuários acompanhem avisos e atualizações relacionados às atividades da plataforma.
 
 
+## Demonstração da Aplicação
+
+### Página inicial
+![Página inicial](imagens/pagina-inicial.png)
+
+### Pesquisa de animais
+![Pesquisa de animais](imagens/pesquisa-pets.png)
+
+### Perfil do animal
+![Perfil do animal](imagens/perfil-animal.png)
+
+### Cadastro de usuário
+![Cadastro de usuário](imagens/cadastro-usuario.png)
+
+### Agendamento de visitas
+![Agendamento de visitas](imagens/agendamento.png)
+
+
+
+Acesso ao Projeto
+
+O código-fonte do MajestAnimais está disponível no GitHub.
+Acessar repositório MajestAnimais
+
+
+## Tecnologias Utilizadas
+
+As seguintes tecnologias e ferramentas foram utilizadas no desenvolvimento do projeto MajestAnimais:
+
+Python: linguagem utilizada no desenvolvimento da lógica do sistema.
+
+Django: framework utilizado para o desenvolvimento do back-end e gerenciamento das funcionalidades.
+
+HTML5: utilizado para estruturar as páginas da aplicação.
+
+CSS3: utilizado para a estilização e organização visual das páginas.
+
+JavaScript: utilizado para adicionar interatividade às páginas.
+
+SQLite: banco de dados utilizado para armazenar as informações da aplicação.
+
+Git e GitHub: utilizados para o controle de versão e gerenciamento do código-fonte do projeto.
+
+
+
 ## Desenvolvedores
 
 - Francisco Guilherme Alves Elias
 - Luma Maria Andrade Bandeira
+
+
+## Licença
+
+Este projeto está licenciado sob a licença MIT. Isso significa que o código pode ser utilizado, copiado, modificado e distribuído, desde que os avisos de direitos autorais e os termos da licença sejam preservados.
+
+## Conclusão
+
+O desenvolvimento do MajestAnimais possibilitou a criação de uma plataforma voltada à facilitação do processo de adoção de animais, aproximando pessoas interessadas em adotar de instituições de proteção animal.
+
+Ao longo do projeto, foram desenvolvidas funcionalidades que permitem o cadastro de usuários e instituições, a divulgação de animais disponíveis para adoção, a pesquisa de animais, o agendamento de visitas e a comunicação entre usuários e instituições.
+
+Além de atender ao objetivo proposto, o projeto proporcionou aos integrantes a oportunidade de colocar em prática os conhecimentos adquiridos durante o curso, especialmente no desenvolvimento web, na utilização do framework Django e no trabalho colaborativo.
+
+
+Como utilizar o projeto
+
+Para utilizar o MajestAnimais em sua máquina, siga as instruções abaixo.
+
+1. Clonar o repositório
+
+Abra o terminal e execute:
+
+git clone https://github.com/guilherme-elias-39/Projeto-sistema-de-adocao---PI.git
+
+2. Entrar na pasta do projeto
+
+cd Projeto-sistema-de-adocao---PI
+
+3. Criar o ambiente virtual
+
+python -m venv venv
+
+4. Ativar o ambiente virtual
+
+No Windows:
+
+venv\Scripts\activate
+
+5. Instalar as dependências
+
+pip install -r requirements.txt
+
+6. Aplicar as migrações
+
+python manage.py migrate
+
+7. Iniciar o servidor
+
+python manage.py runserver
+
+8. Acessar a aplicação
+
+Abra o navegador e acesse:
+
+http://127.0.0.1:8000/
+
+
