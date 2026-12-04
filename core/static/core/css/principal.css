@@ -1,7 +1,7 @@
 /* Estilos exclusivos do painel principal MajestAnimais */
 .painel-principal-page{--painel-green:#145b52;--painel-dark:#10473f;--painel-light:#e6f0ed;--painel-text:#263936;--painel-muted:#73817e;--painel-border:#dce5e2;--painel-bg:#f4f8f7;background:var(--painel-bg);color:var(--painel-text)}
 .painel-principal-page #conteudo-principal{padding:0}
-.painel-layout{display:grid;grid-template-columns:245px minmax(0,1fr);max-width:1600px;min-height:calc(100vh - 120px);margin:0 auto}
+.painel-layout{display:grid;grid-template-columns:285px minmax(0,1fr);max-width:1600px;min-height:calc(100vh - 120px);margin:0 auto}
 .painel-sidebar{position:relative;display:flex;flex-direction:column;gap:0;padding:28px 18px;border-right:1px solid var(--painel-border);background:#fff}
 .painel-brand{display:flex;align-items:center;gap:10px;padding:0 8px;color:var(--painel-dark);font-size:17px;font-weight:800;text-decoration:none}
 .painel-brand-icon{display:grid;place-items:center;width:38px;height:38px;border-radius:12px;color:#fff;background:var(--painel-green);font-size:22px}
