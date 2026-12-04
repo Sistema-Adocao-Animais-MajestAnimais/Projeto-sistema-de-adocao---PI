@@ -1,18 +1,216 @@
-<div align="center">🐾 MajestAnimais</div>
+<h1 align="center">🐾 MajestAnimais</h1>
 
-<div align="center">
+<p align="center">
+  <strong>Plataforma Web de Adoção e Conexão entre Pessoas e Instituições de Proteção Animal</strong>
+</p>
 
-Conectando animais a novos lares!
+<p align="center">
+  O MajestAnimais é uma plataforma web desenvolvida para facilitar o processo de adoção responsável de animais, aproximando pessoas interessadas em adotar de instituições de proteção animal (ONGs).
+</p>
 
-Uma plataforma web dedicada à adoção responsável, aproximando pessoas interessadas em adotar de instituições de proteção animal.
+---
 
-<br>
+## 📌 Índice
 
-<!-- IMAGEM DE CAPA -->
+* [Sobre o Projeto](#sobre-o-projeto)
+* [Objetivo](#objetivo)
+* [Status do Projeto](#status-do-projeto)
+* [Funcionalidades](#funcionalidades)
+* [Demonstração da Aplicação](#demonstração-da-aplicação)
+* [Tecnologias Utilizadas](#tecnologias-utilizadas)
+* [Pré-requisitos](#pré-requisitos)
+* [Instalação e Configuração](#instalação-e-configuração)
+* [Como Executar o Projeto](#como-executar-o-projeto)
+* [Estrutura do Projeto](#estrutura-do-projeto)
+* [Pessoas Contribuidoras](#pessoas-contribuidoras)
+* [Como Contribuir](#como-contribuir)
+* [Licença](#licença)
+* [Conclusão](#conclusão)
 
-<img src="imagens/capa.png" alt="Capa do MajestAnimais" width="850">
+---
 
-<br>
+## 🐶 Sobre o Projeto
+
+O MajestAnimais é um sistema web voltado à adoção de animais, desenvolvido com o propósito de facilitar a comunicação entre pessoas interessadas em adotar e instituições responsáveis pelo acolhimento e cuidado desses animais.
+
+A plataforma permite que os usuários visualizem animais disponíveis para adoção, conheçam as instituições cadastradas e estabeleçam contato para obter informações sobre o processo de adoção.
+
+Além disso, o sistema oferece funcionalidades de gerenciamento para as instituições, permitindo a divulgação dos animais e a organização das solicitações de visitas.
+
+
+---
+
+## 🎯 Objetivo
+
+O principal objetivo do **MajestAnimais** é promover a adoção responsável, utilizando a tecnologia como ferramenta para aproximar animais que precisam de um lar de pessoas dispostas a oferecer cuidado e proteção.
+
+A proposta também busca facilitar a divulgação do trabalho das instituições e melhorar a comunicação entre ONGs e possíveis adotantes.
+
+---
+
+## 📊 Status do Projeto
+
+**Status:** Etapa de finalização e documentação.
+
+O projeto encontra-se em sua etapa de conclusão, com desenvolvimento das funcionalidades, ajustes na aplicação e finalização da documentação técnica.
+
+---
+
+---
+
+## ✨ Funcionalidades
+
+O MajestAnimais reúne funcionalidades destinadas aos usuários e às instituições de proteção animal.
+
+### 👤 Gerenciamento de Usuários
+
+- Cadastro de usuários.
+- Autenticação e login.
+- Acesso ao perfil do usuário.
+
+### 🐕 Gerenciamento de Animais
+
+- Cadastro de animais pelas instituições.
+- Edição e exclusão de animais cadastrados.
+- Visualização dos animais disponíveis para adoção.
+- Consulta às informações e características dos animais.
+- Atualização da situação do animal.
+
+### 🏢 Instituições de Proteção Animal
+
+- Cadastro de instituições.
+- Consulta às instituições cadastradas.
+- Pesquisa de instituições por nome e cidade.
+- Visualização do perfil das instituições.
+
+### 📅 Agendamento de Visitas
+
+- Solicitação de visitas para conhecer os animais.
+- Seleção de data e horário.
+- Organização dos agendamentos.
+- Controle das solicitações de visitas.
+
+### 💬 Comunicação
+
+- Sistema de mensagens entre usuários e instituições.
+- Conversas relacionadas ao processo de adoção.
+
+### 🔔 Notificações
+
+- Notificações sobre atividades e atualizações do sistema.
+- Acompanhamento de informações importantes para os usuários.
+
+---
+
+
+🖥️ Demonstração da Aplicação
+Nesta seção serão apresentadas capturas de tela das principais interfaces do MajestAnimais, demonstrando a organização visual e o funcionamento das funcionalidades desenvolvidas.
+
+As imagens serão organizadas de acordo com as principais áreas do sistema:
+- Página inicial.
+- Tela de login.
+- Cadastro de usuário.
+- Pesquisa de animais.
+- Pesquisa de instituições.
+- Perfil do animal.
+- Perfil da instituição.
+- Agendamento de visitas.
+- Sistema de mensagens.
+- Notificações.
+🛠️ Tecnologias Utilizadas
+As tecnologias utilizadas no desenvolvimento do MajestAnimais foram:
+- Python: linguagem de programação utilizada no desenvolvimento da aplicação.
+- Django: framework responsável pela estrutura e funcionamento do sistema.
+- HTML5: estruturação das páginas.
+- CSS3: estilização e organização visual da interface.
+- SQLite: banco de dados utilizado no armazenamento das informações.
+- JavaScript: utilizado nas interações da interface, quando aplicável.
+- Git: controle de versões do projeto.
+- GitHub: hospedagem do código-fonte e organização do desenvolvimento.
+💻 Pré-requisitos
+Para executar o projeto localmente, é necessário possuir:
+- Python 3.11 ou superior.
+- Git instalado.
+- Visual Studio Code ou outro editor de código.
+- Navegador web.
+- Terminal ou PowerShell.
+⚙️ Instalação e Configuração
+Siga as etapas abaixo para obter e configurar o projeto em sua máquina.
+1. Clonar o repositório
+Abra o terminal e execute:
+git clone https://github.com/guilherme-elias-39/Projeto-sistema-de-adocao---PI.git
+2. Entrar na pasta do projeto
+cd Projeto-sistema-de-adocao---PI
+3. Criar o ambiente virtual
+python -m venv venv
+4. Ativar o ambiente virtual
+No Windows, utilizando PowerShell:
+.\venv\Scripts\Activate.ps1
+5. Instalar as dependências
+pip install django pillow
+▶️ Como Executar o Projeto
+Após concluir a instalação e a configuração, siga os passos:
+1. Aplicar as migrações do banco de dados
+python manage.py migrate
+2. Criar um superusuário (opcional)
+Para acessar a área administrativa do Django:
+python manage.py createsuperuser
+3. Iniciar o servidor de desenvolvimento
+python manage.py runserver
+4. Acessar a aplicação
+Abra o navegador e acesse:
+http://127.0.0.1:8000/
+A aplicação estará disponível localmente para utilização.
+📁 Estrutura do Projeto
+A organização principal do projeto segue a estrutura de uma aplicação Django:
+Projeto-sistema-de-adocao---PI/
+│
+├── configuracao/
+│   ├── settings.py
+│   ├── urls.py
+│   ├── asgi.py
+│   └── wsgi.py
+│
+├── core/
+│   ├── migrations/
+│   ├── templates/
+│   ├── static/
+│   ├── models.py
+│   ├── views.py
+│   ├── urls.py
+│   └── admin.py
+│
+├── media/
+├── manage.py
+├── db.sqlite3
+└── README.md
+Observação: a estrutura acima é ilustrativa e deverá corresponder à organização final dos arquivos do repositório.
+👥 Pessoas Contribuidoras
+O MajestAnimais foi desenvolvido de forma colaborativa, com a participação dos integrantes responsáveis pelo planejamento, desenvolvimento, implementação das funcionalidades e documentação do sistema.
+
+Integrantes:
+- [Nome do integrante 1]
+- [Nome do integrante 2]
+- [Nome do integrante 3]
+🤝 Como Contribuir
+Contribuições e sugestões são importantes para o aprimoramento do projeto.
+
+Para contribuir:
+1. Faça um fork do repositório.
+2. Crie uma branch para sua alteração.
+3. Realize as modificações desejadas.
+4. Faça commit das alterações.
+5. Envie um Pull Request para análise.
+📄 Licença
+Este projeto foi desenvolvido para fins acadêmicos, como parte de uma atividade prática de desenvolvimento de sistemas.
+
+A licença de distribuição deverá ser definida pelos responsáveis pelo projeto.
+💚 Conclusão
+O MajestAnimais representa a aplicação dos conhecimentos adquiridos durante o desenvolvimento de sistemas web, integrando programação, banco de dados, desenvolvimento de interfaces e controle de versões.
+
+Mais do que uma aplicação tecnológica, o projeto busca contribuir para a divulgação da adoção responsável e facilitar a conexão entre pessoas e instituições de proteção animal.
+
+MajestAnimais — Conectando animais a novos lares! 🐾
 
 
 
@@ -20,69 +218,12 @@ Uma plataforma web dedicada à adoção responsável, aproximando pessoas intere
 
 
 
-</div>
 
-📑 Índice
 
-Seção
 
-Conteúdo
 
-01
 
-Sobre o Projeto
 
-02
-
-Status do Projeto
-
-03
-
-Funcionalidades
-
-04
-
-Demonstração da Aplicação
-
-05
-
-Acesso ao Projeto
-
-06
-
-Tecnologias Utilizadas
-
-07
-
-Instalação e Execução
-
-08
-
-Estrutura do Projeto
-
-09
-
-Pessoas Desenvolvedoras
-
-10
-
-Pessoas Contribuidoras
-
-11
-
-Licença
-
-12
-
-Conclusão
-
-🐶 Sobre o Projeto
-
-O MajestAnimais é uma plataforma web desenvolvida com o objetivo de facilitar o processo de adoção de animais, aproximando pessoas interessadas em adotar de instituições de proteção animal (ONGs).
-
-A plataforma permite que os usuários pesquisem animais disponíveis para adoção, conheçam as instituições cadastradas e agendem visitas para conhecer os animais. Além disso, as instituições podem realizar o cadastro e o gerenciamento dos animais disponíveis para adoção.
-
-O projeto busca tornar o processo de adoção mais acessível e organizado, contribuindo para a conexão entre animais que precisam de um lar e pessoas interessadas em oferecer um novo lar a eles.
 
 <div align="center">
 
