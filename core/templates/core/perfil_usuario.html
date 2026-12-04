@@ -195,6 +195,9 @@
                                 autocomplete="name"
                                 required
                             >
+                            <div class="consent-error">
+                                {{ form.nome.errors }}
+                            </div>
                         </div>
 
                         <div class="profile-field">
@@ -207,6 +210,9 @@
                                 autocomplete="email"
                                 required
                             >
+                            <div class="consent-error">
+                                {{ form.email.errors }}
+                            </div>
                         </div>
 
                         <div class="profile-field">
