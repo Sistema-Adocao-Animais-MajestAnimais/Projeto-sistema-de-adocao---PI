@@ -1,6 +1,14 @@
 
 <h1 align="center"> MajestAnimais </h1> 
-Sistema Web para adoção e gerenciamento de animais.
+
+IMAGEM AQUI
+
+![CSS](https://img.shields.io/badge/CSS-42.7%25-1572B6?logo=css3&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-33.2%25-E34F26?logo=html5&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-12.5%25-F7DF1E?logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-11.6%25-3776AB?logo=python&logoColor=white)
+
+## Sobre o projeto
 
 ## Desenvolvedores
 
