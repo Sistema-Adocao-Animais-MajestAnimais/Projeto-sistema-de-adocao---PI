@@ -1,5 +1,5 @@
-# MajestAnimais
 
+<h1 align="center"> MajestAnimais </h1> 
 Sistema Web para adoção e gerenciamento de animais.
 
 ## Desenvolvedores
