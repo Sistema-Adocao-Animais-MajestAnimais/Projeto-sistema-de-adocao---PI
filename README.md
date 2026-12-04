@@ -1,4 +1,4 @@
-# Projeto PI - Adoção de Animais
+# MajestAnimais
 
 Sistema Web para adoção e gerenciamento de animais.
 
