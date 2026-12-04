@@ -6,7 +6,7 @@
 {% block body_class %}user-profile-page{% endblock %}
 
 {% block extra_css %}
-<link rel="stylesheet" href="{% static 'core/css/perfil_usuario.css' %}">
+<link rel="stylesheet" href="{% static 'usuarios/css/perfil_usuario.css' %}">
 {% endblock %}
 
 {% block content %}
@@ -33,7 +33,7 @@
                 <div class="profile-user-avatar">
                     <img
                         src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=85"
-                        alt="Foto de perfil de Ana Silva"
+                        alt="Foto de perfil"
                     >
                 </div>
 
@@ -191,7 +191,7 @@
                                 type="text"
                                 id="user-name"
                                 name="nome"
-                                value="{{ usuario.nome }}"
+                                value="{{ form.nome.value|default:usuario.nome }}"
                                 autocomplete="name"
                                 required
                             >
@@ -206,7 +206,7 @@
                                 type="email"
                                 id="user-email"
                                 name="email"
-                                value="{{ usuario.email }}"
+                                value="{{ form.email.value|default:usuario.email }}"
                                 autocomplete="email"
                                 required
                             >
