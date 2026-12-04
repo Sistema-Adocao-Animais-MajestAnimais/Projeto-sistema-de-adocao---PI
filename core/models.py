@@ -102,6 +102,8 @@ class Agendamento(models.Model):
     )
     data = models.DateField()
     horario = models.TimeField()
+    telefone = models.CharField(max_length=20, default='')
+    mensagem = models.TextField(blank=True, default='')
     situacao = models.CharField(
         max_length=20,
         choices=SITUACOES,

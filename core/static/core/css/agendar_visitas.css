@@ -24,5 +24,16 @@
 .visit-submit{display:flex;align-items:center;justify-content:space-between;width:100%;min-height:49px;padding:13px 18px;border:0;border-radius:12px;color:#fff;background:var(--green,#145b52);box-shadow:0 8px 18px rgba(20,91,82,.16);font:inherit;font-size:14px;font-weight:700;cursor:pointer;transition:background .2s,transform .2s}
 .visit-submit:hover{background:var(--green-dark,#10473f);transform:translateY(-1px)}.visit-submit span:last-child{font-size:20px}
 .form-status{margin:10px 0 0;color:var(--green,#145b52);font-size:13px;line-height:1.5}.privacy-note{margin:14px 0 0;color:var(--muted,#73817e);font-size:11px;line-height:1.5}
+.consent-error .errorlist {
+    list-style: none;
+    margin: 8px 0 16px 6px;
+    padding: 0;
+}
+
+.consent-error .errorlist li {
+    color: #b33b36;
+    font-size: 0.87rem;
+    font-weight: 400;
+}
 @media(max-width:850px){.visit-layout{grid-template-columns:1fr}.visit-aside{padding:30px}.visit-aside h1{max-width:600px}.visit-pet-card{max-width:430px}}
 @media(max-width:560px){.schedule-visit-page #conteudo-principal{padding:18px 12px 38px}.visit-layout{border-radius:16px}.visit-aside,.visit-form-panel{padding:22px}.form-grid{grid-template-columns:1fr;gap:15px}.field-wide{grid-column:auto}.visit-aside h1{font-size:32px}}
