@@ -1,7 +1,7 @@
 <h1 align="center">🐾 MajestAnimais</h1>
 
 <p align="center">
-  <strong>Plataforma Web de Adoção e Conexão entre Pessoas e Instituições de Proteção Animal</strong>
+  <strong>Plataforma Web de Adoção e Conexão entre Pessoas e ONGs de adoção a Animal</strong>
 </p>
 
 <p align="center">
@@ -10,7 +10,7 @@
 
 ---
 
-## 📌 Índice
+##  Índice
 
 * [Sobre o Projeto](#sobre-o-projeto)
 * [Objetivo](#objetivo)
@@ -20,16 +20,13 @@
 * [Tecnologias Utilizadas](#tecnologias-utilizadas)
 * [Pré-requisitos](#pré-requisitos)
 * [Instalação e Configuração](#instalação-e-configuração)
-* [Como Executar o Projeto](#como-executar-o-projeto)
 * [Estrutura do Projeto](#estrutura-do-projeto)
 * [Pessoas Contribuidoras](#pessoas-contribuidoras)
-* [Como Contribuir](#como-contribuir)
-* [Licença](#licença)
 * [Conclusão](#conclusão)
 
 ---
 
-## 🐶 Sobre o Projeto
+##  Sobre o Projeto
 
 O MajestAnimais é um sistema web voltado à adoção de animais, desenvolvido com o propósito de facilitar a comunicação entre pessoas interessadas em adotar e instituições responsáveis pelo acolhimento e cuidado desses animais.
 
@@ -40,7 +37,7 @@ Além disso, o sistema oferece funcionalidades de gerenciamento para as institui
 
 ---
 
-## 🎯 Objetivo
+##  Objetivo
 
 O principal objetivo do **MajestAnimais** é promover a adoção responsável, utilizando a tecnologia como ferramenta para aproximar animais que precisam de um lar de pessoas dispostas a oferecer cuidado e proteção.
 
@@ -48,7 +45,7 @@ A proposta também busca facilitar a divulgação do trabalho das instituições
 
 ---
 
-## 📊 Status do Projeto
+##  Status do Projeto
 
 **Status:** Etapa de finalização e documentação.
 
@@ -56,17 +53,17 @@ O projeto encontra-se em sua etapa de conclusão, com desenvolvimento das funcio
 
 ---
 
-## ✨ Funcionalidades
+##  Funcionalidades
 
 O MajestAnimais reúne funcionalidades destinadas aos usuários e às instituições de proteção animal.
 
-### 👤 Gerenciamento de Usuários
+###  Gerenciamento de Usuários
 
 - Cadastro de usuários.
 - Autenticação e login.
 - Acesso ao perfil do usuário.
 
-### 🐕 Gerenciamento de Animais
+###  Gerenciamento de Animais
 
 - Cadastro de animais pelas instituições.
 - Edição e exclusão de animais cadastrados.
@@ -74,26 +71,26 @@ O MajestAnimais reúne funcionalidades destinadas aos usuários e às instituiç
 - Consulta às informações e características dos animais.
 - Atualização da situação do animal.
 
-### 🏢 Instituições de Proteção Animal
+###  Instituições de Proteção Animal
 
 - Cadastro de instituições.
 - Consulta às instituições cadastradas.
 - Pesquisa de instituições por nome e cidade.
 - Visualização do perfil das instituições.
 
-### 📅 Agendamento de Visitas
+###  Agendamento de Visitas
 
 - Solicitação de visitas para conhecer os animais.
 - Seleção de data e horário.
 - Organização dos agendamentos.
 - Controle das solicitações de visitas.
 
-### 💬 Comunicação
+###  Comunicação
 
 - Sistema de mensagens entre usuários e instituições.
 - Conversas relacionadas ao processo de adoção.
 
-### 🔔 Notificações
+###  Notificações
 
 - Notificações sobre atividades e atualizações do sistema.
 - Acompanhamento de informações importantes para os usuários.
@@ -101,7 +98,7 @@ O MajestAnimais reúne funcionalidades destinadas aos usuários e às instituiç
 ---
 
 
-## 🖥️ Demonstração da Aplicação
+##  Demonstração da Aplicação
 
 Nesta seção serão apresentadas capturas de tela das principais interfaces do MajestAnimais, demonstrando a organização visual e o funcionamento das funcionalidades desenvolvidas.
 
@@ -115,10 +112,10 @@ Nesta seção serão apresentadas capturas de tela das principais interfaces do 
 - Agendamento de visitas.
 - Sistema de mensagens.
 - Notificações.
-- 
+
 ---
 
-## 🛠️ Tecnologias Utilizadas
+##  Tecnologias Utilizadas
 
 As tecnologias utilizadas no desenvolvimento do MajestAnimais foram:
 
@@ -133,7 +130,7 @@ As tecnologias utilizadas no desenvolvimento do MajestAnimais foram:
 
 ---
 
-## 💻 Pré-requisitos
+##  Pré-requisitos
 
 Para executar o projeto localmente, é necessário possuir:
 
@@ -144,26 +141,7 @@ Para executar o projeto localmente, é necessário possuir:
 - Terminal ou PowerShell.
 
 ---
-
-
-
----
-
-## 🛠️ Tecnologias Utilizadas
-
-As tecnologias utilizadas no desenvolvimento do MajestAnimais foram:
-
-- **Python:** linguagem de programação utilizada no desenvolvimento da aplicação.
-- **Django:** framework responsável pela estrutura e funcionamento do sistema.
-- **HTML5:** estruturação das páginas.
-- **CSS3:** estilização e organização visual da interface.
-- **SQLite:** banco de dados utilizado no armazenamento das informações.
-- **JavaScript:** utilizado nas interações da interface, quando aplicável.
-- **Git:** controle de versões do projeto.
-- **GitHub:** hospedagem do código-fonte e organização do desenvolvimento.
-
----
-## ⚙️ Instalação e Configuração
+##  Instalação e Configuração
 
 Siga as etapas abaixo para obter e configurar o projeto em sua máquina.
 
@@ -177,7 +155,7 @@ git clone https://github.com/guilherme-elias-39/Projeto-sistema-de-adocao---PI.g
 
 ---
 
-## 💻 Pré-requisitos
+##  Pré-requisitos
 
 Para executar o projeto localmente, é necessário possuir:
 
@@ -188,7 +166,7 @@ Para executar o projeto localmente, é necessário possuir:
 - Terminal ou PowerShell.
 
 ---
-## ⚙️ Instalação e Configuração
+##  Instalação e Configuração
 
 Siga as etapas abaixo para obter e configurar o projeto em sua máquina.
 
@@ -227,20 +205,7 @@ pip install django pillow
 
 
 
-
-## 💻 Pré-requisitos
-
-Para executar o projeto localmente, é necessário possuir:
-
-- Python 3.11 ou superior.
-- Git instalado.
-- Visual Studio Code ou outro editor de código.
-- Navegador web.
-- Terminal ou PowerShell.
-
----
-
-## ▶️ Como Executar o Projeto
+##  Como Executar o Projeto
 
 Após concluir a instalação e a configuração, siga os passos abaixo para executar a aplicação.
 
@@ -274,7 +239,7 @@ A aplicação estará disponível localmente para utilização.
 
 ---
 
-## 📁 Estrutura do Projeto
+##  Estrutura do Projeto
 
 A organização principal do projeto segue a estrutura de uma aplicação Django:
 
@@ -302,45 +267,21 @@ Projeto-sistema-de-adocao---PI/
 └── README.md
 ```
 
-**Observação:** a estrutura acima é ilustrativa e deverá corresponder à organização final dos arquivos do repositório.
 
 ---
 
-## 👥 Pessoas Contribuidoras
+##  Pessoas Contribuidoras
 
 O MajestAnimais foi desenvolvido de forma colaborativa, com a participação dos integrantes responsáveis pelo planejamento, desenvolvimento, implementação das funcionalidades e documentação do sistema.
 
 **Integrantes:**
 
-- [Nome do integrante 1]
-- [Nome do integrante 2]
-- [Nome do integrante 3]
+- Francisco Guilherme Alves Elias
+- Luma Maria Andrade Bandeira
 
 ---
 
-## 🤝 Como Contribuir
-
-Contribuições e sugestões são importantes para o aprimoramento do projeto.
-
-Para contribuir, siga as etapas:
-
-1. Faça um fork do repositório.
-2. Crie uma branch para sua alteração.
-3. Realize as modificações desejadas.
-4. Faça commit das alterações.
-5. Envie um Pull Request para análise.
-
----
-
-## 📄 Licença
-
-Este projeto foi desenvolvido para fins acadêmicos, como parte de uma atividade prática de desenvolvimento de sistemas.
-
-A licença de distribuição deverá ser definida pelos responsáveis pelo projeto.
-
----
-
-## 💚 Conclusão
+##  Conclusão
 
 O MajestAnimais representa a aplicação dos conhecimentos adquiridos durante o desenvolvimento de sistemas web, integrando programação, banco de dados, desenvolvimento de interfaces e controle de versões.
 
