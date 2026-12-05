@@ -455,6 +455,20 @@
     font-weight: 800;
 }
 
+.notifications-list {
+    min-width: 0;
+    overflow: hidden;
+}
+
+.notifications-list .empty-state {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 100%;
+    padding: 24px;
+    text-align: center;
+    overflow-wrap: break-word;
+}
+
 
 /* ==========================================
    7. RESPONSIVIDADE
