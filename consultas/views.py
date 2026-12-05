@@ -1,5 +1,6 @@
 from django.shortcuts import render, get_object_or_404
 from django.db.models import Q
+from django.http import Http404
 from .models import Animal, Instituicao
 # Create your views here.
 
@@ -57,6 +58,7 @@ def perfil_animal(request, animal_id):
 
     return render(request,'consultas/animal.html',{'animal': animal}
     )
+
 
 def perfil_ong(request, ong_id):
 

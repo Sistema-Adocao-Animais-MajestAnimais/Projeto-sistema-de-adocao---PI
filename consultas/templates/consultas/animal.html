@@ -1,3 +1,4 @@
+
 {% extends "base.html" %}
 {% load static %}
 
@@ -12,32 +13,41 @@
 {% block content %}
 <section class="animal-detail">
 
+    <!-- NAVEGAÇÃO ESTRUTURAL -->
     <nav class="breadcrumb" aria-label="Navegação estrutural">
         <a href="{% url 'pagina_principal' %}">Início</a>
-        <span>/</span>
+
+        <span aria-hidden="true">/</span>
+
         <a href="{% url 'pesquisa_pets' %}">Encontrar animais</a>
-        <span>/</span>
+
+        <span aria-hidden="true">/</span>
+
         <span aria-current="page">{{ animal.nome }}</span>
     </nav>
 
     <div class="animal-layout">
 
-        <!-- Foto do animal -->
+        <!-- FOTO DO ANIMAL -->
         <section class="animal-gallery" aria-label="Foto do animal">
             <div class="gallery-main">
+
                 {% if animal.imagem %}
                     <img
                         id="main-animal-image"
                         src="{{ animal.imagem.url }}"
                         alt="Foto de {{ animal.nome }}"
+                        decoding="async"
                     >
                 {% else %}
                     <img
                         id="main-animal-image"
                         src="{% static 'core/img/pet-placeholder.png' %}"
-                        alt="Foto não cadastrada para {{ animal.nome }}"
+                        alt="Imagem não cadastrada para {{ animal.nome }}"
+                        decoding="async"
                     >
                 {% endif %}
+
             </div>
 
             <p class="gallery-hint">
@@ -45,12 +55,16 @@
             </p>
         </section>
 
-        <!-- Informações do animal -->
-        <section class="animal-information">
+        <!-- INFORMAÇÕES DO ANIMAL -->
+        <section
+            class="animal-information"
+            aria-labelledby="animal-name"
+        >
 
-            <!-- Instituição responsável -->
+            <!-- INSTITUIÇÃO RESPONSÁVEL -->
             <div class="animal-topline">
                 <div class="organization">
+
                     <div class="organization-mark" aria-hidden="true">
                         🐾
                     </div>
@@ -59,10 +73,11 @@
                         <strong>{{ animal.instituicao.nome }}</strong>
                         <span>{{ animal.instituicao.cidade }}</span>
                     </div>
+
                 </div>
             </div>
 
-            <!-- Nome -->
+            <!-- NOME DO ANIMAL -->
             <div class="animal-title-row">
                 <div>
                     <p class="eyebrow">
@@ -73,11 +88,12 @@
                 </div>
             </div>
 
-            <!-- Informações básicas -->
-            <div class="quick-facts">
+            <!-- INFORMAÇÕES BÁSICAS -->
+            <div class="quick-facts" aria-label="Informações básicas">
 
                 <span>
-                    🐾 {{ animal.get_especie_display }}
+                    <span aria-hidden="true">🐾</span>
+                    {{ animal.get_especie_display }}
                 </span>
 
                 <span>
@@ -94,44 +110,65 @@
 
             </div>
 
-            <!-- Localização -->
+            <!-- LOCALIZAÇÃO -->
             <p class="location-line">
-                ⌖ &nbsp;{{ animal.instituicao.cidade }}
+                <span aria-hidden="true">⌖</span>
+                {{ animal.instituicao.cidade }}
             </p>
 
-            <!-- Características -->
-            <section class="detail-section">
-                <h2>Características</h2>
+            <!-- CARACTERÍSTICAS -->
+            <section
+                class="detail-section"
+                aria-labelledby="animal-characteristics"
+            >
+                <h2 id="animal-characteristics">Características</h2>
 
                 {% if animal.caracteristicas %}
                     <p>{{ animal.caracteristicas|linebreaksbr }}</p>
                 {% else %}
-                    <p>As características deste animal ainda não foram informadas.</p>
+                    <p>
+                        As características deste animal ainda não foram informadas.
+                    </p>
                 {% endif %}
             </section>
 
-            <!-- Descrição -->
-            <section class="detail-section">
-                <h2>▤ &nbsp; Sobre o animal</h2>
+            <!-- DESCRIÇÃO -->
+            <section
+                class="detail-section"
+                aria-labelledby="animal-description"
+            >
+                <h2 id="animal-description">
+                    <span aria-hidden="true">▤</span>
+                    Sobre o animal
+                </h2>
 
                 {% if animal.descricao %}
                     <p>{{ animal.descricao|linebreaksbr }}</p>
                 {% else %}
-                    <p>A instituição ainda não adicionou uma descrição para este animal.</p>
+                    <p>
+                        A instituição ainda não adicionou uma descrição para este animal.
+                    </p>
                 {% endif %}
             </section>
 
-            <!-- Situação de adoção -->
-            <section class="detail-section">
-                <h2>♡ &nbsp; Situação</h2>
+            <!-- SITUAÇÃO DE ADOÇÃO -->
+            <section
+                class="detail-section"
+                aria-labelledby="animal-situation"
+            >
+                <h2 id="animal-situation">
+                    <span aria-hidden="true">♡</span>
+                    Situação
+                </h2>
 
                 <p>{{ animal.get_situacao_display }}</p>
             </section>
 
-            <!-- Ações -->
+            <!-- AÇÕES -->
             <div class="animal-actions">
 
                 {% if animal.situacao == 'disponivel' %}
+
                     <a
                         class="primary-button"
                         href="{% url 'agendar_visita' animal.id %}"
@@ -143,16 +180,25 @@
                             stroke="currentColor"
                             stroke-width="1.8"
                         >
-                            <rect x="3" y="5" width="18" height="16" rx="2"/>
+                            <rect
+                                x="3"
+                                y="5"
+                                width="18"
+                                height="16"
+                                rx="2"
+                            />
                             <path d="M16 3v4M8 3v4M3 10h18M8 14h3"/>
                         </svg>
 
                         Agendar visita
                     </a>
+
                 {% else %}
+
                     <p class="adoption-unavailable">
                         Este animal não está disponível para adoção no momento.
                     </p>
+
                 {% endif %}
 
                 <a
@@ -165,8 +211,12 @@
             </div>
 
         </section>
+
     </div>
+
 </section>
 {% endblock %}
 
-{% block extra_js %}<script src="{% static 'js/animal.js' %}" defer></script>{% endblock %}
+{% block extra_js %}
+<script src="{% static 'consultas/js/animal.js' %}" defer></script>
+{% endblock %}
