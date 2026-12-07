@@ -6,15 +6,36 @@ from consultas.models import Instituicao
 Usuario = get_user_model()
 
 class CadastroInstituicaoForm(forms.Form):
-    nome_instituicao = forms.CharField(max_length=150)
-    cnpj = forms.CharField(max_length=18)
-    email = forms.EmailField(max_length=150)
-    telefone = forms.CharField(max_length=20)
-    cidade = forms.CharField(max_length=100)
-    endereco = forms.CharField(max_length=200)
+    nome_instituicao = forms.CharField(
+        max_length=150,
+        error_messages={'required': 'Este campo é obrigatório.'}
+    )
+    cnpj = forms.CharField(
+        max_length=18,
+        error_messages={'required': 'Este campo é obrigatório.'}
+    )
+    email = forms.EmailField(
+        max_length=150,
+        error_messages={'required': 'Este campo é obrigatório.',
+        'invalid': 'Informe um endereço de e-mail válido.'},
+        
+    )
+    telefone = forms.CharField(
+        max_length=20,
+        error_messages={'required': 'Este campo é obrigatório.'}
+    )
+    cidade = forms.CharField(
+        max_length=100,
+        error_messages={'required': 'Este campo é obrigatório.'}
+    )
+    endereco = forms.CharField(
+        max_length=200,
+        error_messages={'required': 'Este campo é obrigatório.'}
+    )
     descricao = forms.CharField(
         max_length=1000,
-        widget=forms.Textarea()
+        widget=forms.Textarea(),
+        error_messages={'required': 'Este campo é obrigatório.'}
     )
 
     def clean_cnpj(self):
@@ -95,25 +116,90 @@ class CadastroInstituicaoForm(forms.Form):
 
         return telefone
 
+
 class CadastroUsuarioForm(forms.Form):
-    nome = forms.CharField(max_length=150)
-    cpf = forms.CharField(max_length=14)
-    email = forms.EmailField()
-    senha = forms.CharField( min_length=8, widget=forms.PasswordInput())
-    confirmar_senha = forms.CharField(widget=forms.PasswordInput())
+    nome = forms.CharField(
+        max_length=150,
+        error_messages={
+            'required': 'Este campo é obrigatório.'
+        }
+    )
+
+    cpf = forms.CharField(
+        max_length=14,
+        error_messages={
+            'required': 'Este campo é obrigatório.'
+        }
+    )
+
+    email = forms.EmailField(
+        error_messages={
+            'required': 'Este campo é obrigatório.',
+            'invalid': 'Informe um endereço de e-mail válido.'
+        }
+    )
+
+    senha = forms.CharField(
+        min_length=8,
+        widget=forms.PasswordInput(),
+        error_messages={
+            'required': 'Este campo é obrigatório.',
+            'min_length': 'A senha deve ter pelo menos 8 caracteres.'
+        }
+    )
+
+    confirmar_senha = forms.CharField(
+        widget=forms.PasswordInput(),
+        error_messages={
+            'required': 'Este campo é obrigatório.'
+        }
+    )
 
     def clean_cpf(self):
         cpf = self.cleaned_data['cpf']
+        numeros_cpf = ''.join(filter(str.isdigit, cpf))
 
-        if Usuario.objects.filter(cpf=cpf).exists():
+        if len(numeros_cpf) != 11 or numeros_cpf == numeros_cpf[0] * 11:
+            raise forms.ValidationError('Informe um CPF válido.')
+
+        soma = 0
+
+        for i in range(9):
+            soma += int(numeros_cpf[i]) * (10 - i)
+
+        resto = (soma * 10) % 11
+        digito1 = 0 if resto == 10 else resto
+
+        if digito1 != int(numeros_cpf[9]):
+            raise forms.ValidationError('Informe um CPF válido.')
+
+        soma = 0
+
+        for i in range(10):
+            soma += int(numeros_cpf[i]) * (11 - i)
+
+        resto = (soma * 10) % 11
+        digito2 = 0 if resto == 10 else resto
+
+        if digito2 != int(numeros_cpf[10]):
+            raise forms.ValidationError('Informe um CPF válido.')
+
+        cpf_formatado = (
+            numeros_cpf[:3] + '.' +
+            numeros_cpf[3:6] + '.' +
+            numeros_cpf[6:9] + '-' +
+            numeros_cpf[9:]
+        )
+
+        if Usuario.objects.filter(cpf=cpf_formatado).exists():
             raise forms.ValidationError('Este CPF já está cadastrado.')
 
-        return cpf
+        return cpf_formatado
 
     def clean_email(self):
         email = self.cleaned_data['email']
 
-        if Usuario.objects.filter(email=email).exists():
+        if Usuario.objects.filter(email__iexact=email).exists():
             raise forms.ValidationError('Este e-mail já está cadastrado.')
 
         return email

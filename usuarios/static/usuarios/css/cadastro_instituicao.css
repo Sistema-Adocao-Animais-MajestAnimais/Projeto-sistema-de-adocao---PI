@@ -192,9 +192,25 @@
 /* Mensagens de validação */
 
 .ong-erro {
+    display: block;
+    margin: 2px 0 0;
     color: #b33b36;
     font-size: 0.77rem;
     line-height: 1.4;
+}
+
+.ong-erro:empty {
+    display: none;
+}
+
+.ong-erro ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.ong-erro li {
+    margin: 0;
 }
 
 .ong-mensagem {
@@ -295,84 +311,6 @@
 .btn-outline:active {
     transform: scale(0.99);
 }
-
-.btn-outline {
-    color: var(--green);
-    background: transparent;
-}
-
-.btn-outline:hover {
-    background: var(--green-light);
-}
-
-.login-form .btn-primary {
-    margin-top: 2px;
-}
-
-.create-account {
-    margin: 17px 0 0;
-    text-align: center;
-    font-size: 0.84rem;
-    color: #6d7c77;
-}
-
-.create-account a {
-    color: var(--green);
-    font-weight: 700;
-}
-
-.create-account a:hover {
-    text-decoration: underline;
-}
-
-.login-divider {
-    display: flex;
-    align-items: center;
-    gap: 13px;
-    margin: 19px 0;
-}
-
-.login-divider > span:first-child,
-.login-divider > span:last-child {
-    height: 1px;
-    flex: 1;
-    background: #e1e9e6;
-}
-
-.divider-label {
-    color: #89958f;
-    font-size: 0.84rem;
-}
-
-.login-message {
-    margin: 0;
-    color: #a63b35;
-    font-size: 0.84rem;
-}
-
-.login-message:empty {
-    display: none;
-}
-
-.login-caption {
-    margin: 0;
-    color: #83918c;
-    text-align: center;
-    font-size: 0.86rem;
-}
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 

@@ -141,7 +141,7 @@
 
                 <div class="profile-menu-divider"></div>
 
-                <a href="{% url 'login' %}"
+                <a href="{% url 'logout' %}"
                     class="profile-menu-item profile-logout"
                     id="logout-button">
 
@@ -510,7 +510,7 @@
                 Cancelar
             </button>
 
-            <a href="/logout/" class="profile-button primary" id="confirm-logout">
+            <a href="{% url 'logout' %}" class="profile-button primary" id="confirm-logout">
                 Sair da conta
             </a>
         </div>
@@ -520,5 +520,5 @@
 {% endblock %}
 
 {% block extra_js %}
-<script src="{% static 'core/js/perfil_usuario.js' %}" defer></script>
+<script src="{% static 'usuarios/js/perfil_usuario.js' %}" defer></script>
 {% endblock %}

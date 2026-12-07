@@ -185,26 +185,21 @@ document.addEventListener("DOMContentLoaded", function () {
      * CONFIRMAÇÃO DE SAÍDA
      */
 
-    if (logoutButton && logoutDialog) {
-
-        logoutButton.addEventListener("click", function () {
+        if (logoutButton && logoutDialog) {
+        logoutButton.addEventListener("click", function (event) {
+            event.preventDefault();
 
             if (typeof logoutDialog.showModal === "function") {
-
                 logoutDialog.showModal();
-
             } else {
-
                 const confirmLogout = window.confirm(
                     "Deseja sair da sua conta?"
                 );
 
                 if (confirmLogout) {
-                    window.location.href = "/logout/";
+                    window.location.href = logoutButton.href;
                 }
-
             }
-
         });
 
         cancelLogoutButton.addEventListener("click", function () {
