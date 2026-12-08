@@ -1,4 +1,4 @@
-<h1 align="center">🐾 MajestAnimais</h1>
+<img width="1872" height="2376" alt="image" src="https://github.com/user-attachments/assets/2570e2e1-e6c3-45b0-8fa6-ca4447bded16" /><h1 align="center">🐾 MajestAnimais</h1>
 
 <p align="center">
   <strong>Plataforma Web de Adoção e Conexão entre Pessoas e ONGs de adoção de Animais</strong>
@@ -105,15 +105,40 @@ Nesta seção serão apresentadas capturas de tela das principais interfaces do 
 ![Página principal do sistema](prints/pagina-principal.png)
   
 - Tela de login.
+![Página de login do sistema](prints/login.png)
+  
 - Cadastro de usuário.
-- Pesquisa de animais.
-- Pesquisa de instituições.
-- Perfil do animal.
-- Perfil da instituição.
-- Agendamento de visitas.
-- Sistema de mensagens.
-- Notificações.
+![Página do cadastro do usuário no sistema](prints/cadastro_usuario.png)
 
+- Cadastro de ONGs.
+![Página do cadastro de ONGs no sistema](prints/cadastro_instituicao.png)
+
+- Pesquisa de animais.
+![Página de pesquisa de animais no sistema](prints/pesquisa_pets.png)
+  
+- Pesquisa de instituições.
+![Página de pesquisa de ONGs no sistema](prints/pesquisa_instituicoes.png)
+
+- Perfil do animal.
+![Página de perfil do animal no sistema](prints/perfil-animal_3.png)
+
+- Perfil da instituição.
+![Página de perfil da ONG no sistema](prints/perfil_ong_4.png)
+
+- Agendamento de visitas.
+![Página de agendamento de visita](prints/agendar-visita_3.png)
+
+- Visualização de agendamentos.
+![Página de visualizar os agendamentos de visita](prints/agendamentos.png)
+
+- Perfil do usuário.
+![Página de perfil do usuário no sistema](prints/perfil_usuario.png)
+
+- Sistema de mensagens.
+![Página de mensagem](prints/mensagens__ong=4.png)
+
+- Notificações.
+![Página de notificações](prints/notificacoes.png)
 ---
 
 ##  Tecnologias Utilizadas
