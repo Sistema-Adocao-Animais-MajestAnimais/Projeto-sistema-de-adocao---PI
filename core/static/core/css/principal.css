@@ -59,26 +59,26 @@
 .painel-menu-label {
     margin: 38px 10px 12px;
     color: #98a5a1;
-    font-size: 10px;
+    font-size: 12px;
     font-weight: 800;
     letter-spacing: .12em;
 }
 
 .painel-nav {
     display: grid;
-    gap: 6px;
+    gap: 8px;
 }
 
 .painel-nav-link {
     display: flex;
     align-items: center;
     gap: 12px;
-    min-height: 44px;
+    min-height: 48px;
     padding: 0 12px;
     border-radius: 10px;
     color: #667873;
-    font-size: 13px;
-    font-weight: 600;
+    font-size: 14px;
+    font-weight: 500;
     text-decoration: none;
     transition: background .2s, color .2s;
 }
@@ -300,6 +300,69 @@
     line-height: 1.65;
 }
 
+.painel-search {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    width: min(390px, 44%);
+    padding: 7px 8px 7px 12px;
+    border: 1px solid var(--painel-border);
+    border-radius: 11px;
+    background: #fff;
+}
+
+.painel-search>span {
+    color: var(--painel-green);
+    font-size: 23px;
+}
+
+.painel-search input {
+    flex: 1;
+    min-width: 0;
+    padding: 7px 0;
+    border: 0;
+    outline: 0;
+    color: var(--painel-text);
+    background: transparent;
+    font: inherit;
+    font-size: 12px;
+}
+
+.painel-search input::placeholder {
+    color: #9aa7a3;
+}
+
+.painel-search kbd {
+    padding: 4px 5px;
+    border: 1px solid #e7ecea;
+    border-radius: 5px;
+    color: #899691;
+    background: #f8faf9;
+    font-size: 9px;
+    white-space: nowrap;
+}
+
+.painel-search select {
+    max-width: 82px;
+    padding: 7px 3px;
+    border: 1px solid var(--painel-border);
+    border-radius: 7px;
+    color: var(--painel-text);
+    background: #fff;
+    font-size: 10px;
+}
+
+.painel-search button {
+    padding: 9px 11px;
+    border: 0;
+    border-radius: 8px;
+    color: #fff;
+    background: var(--painel-green);
+    font-size: 11px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
 .painel-hero {
     position: relative;
     isolation: isolate;
@@ -419,6 +482,15 @@
     font-size: 11px;
 }
 
+.painel-section-actions select {
+    padding: 7px 9px;
+    border: 1px solid var(--painel-border);
+    border-radius: 8px;
+    color: var(--painel-text);
+    background: #fff;
+    font: inherit;
+}
+
 .painel-view-all {
     display: inline-flex;
     align-items: center;
@@ -482,6 +554,28 @@
     font-weight: 700;
 }
 
+.painel-favorite {
+    position: absolute;
+    top: 9px;
+    right: 9px;
+    display: grid;
+    place-items: center;
+    width: 30px;
+    height: 30px;
+    border: 1px solid rgba(255, 255, 255, .8);
+    border-radius: 50%;
+    color: var(--painel-green);
+    background: rgba(255, 255, 255, .95);
+    font-size: 21px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.painel-favorite[aria-pressed=true] {
+    color: #c04d58;
+    background: #fff3f4;
+}
+
 .painel-pet-info {
     padding: 12px;
 }
@@ -528,6 +622,15 @@
 
 .painel-pet-link:hover {
     text-decoration: underline;
+}
+
+.painel-empty {
+    padding: 20px;
+    border: 1px dashed var(--painel-border);
+    border-radius: 12px;
+    color: var(--painel-muted);
+    text-align: center;
+    font-size: 13px;
 }
 
 .painel-ongs {
@@ -602,6 +705,10 @@
         align-items: flex-start;
         flex-direction: column;
     }
+
+    .painel-search {
+        width: min(500px, 100%);
+    }
 }
 
 @media(max-width:760px) {
@@ -632,9 +739,9 @@
 
     .painel-nav-link {
         flex: 0 0 auto;
-        min-height: 38px;
+        min-height: 40px;
         padding: 0 10px;
-        font-size: 11px;
+        font-size: 12px;
     }
 
     .painel-nav-link>span:first-child {
@@ -717,6 +824,26 @@
         font-size: 29px;
     }
 
+    .painel-search {
+        flex-wrap: wrap;
+    }
+
+    .painel-search input {
+        min-width: 100px;
+    }
+
+    .painel-search kbd {
+        display: none;
+    }
+
+    .painel-search select {
+        max-width: 88px;
+    }
+
+    .painel-search button {
+        padding: 9px;
+    }
+
     .painel-hero {
         min-height: 205px;
     }
@@ -771,5 +898,55 @@
 
     .painel-ongs h2 {
         font-size: 18px;
+    }
+}
+
+/* ========================================
+   PADRONIZAÇÃO DO MENU LATERAL
+======================================== */
+
+.painel-sidebar,
+.painel-sidebar * {
+    font-family: inherit;
+}
+
+.painel-menu-label {
+    font-size: 12px;
+}
+
+.painel-nav {
+    gap: 8px;
+}
+
+.painel-nav-link {
+    min-height: 48px;
+    padding: 0 12px;
+    gap: 12px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.painel-nav-link.is-active {
+    font-weight: 800;
+}
+
+.painel-nav-link > span:first-child {
+    width: 22px;
+    font-size: 20px;
+}
+
+@media (max-width: 760px) {
+    .painel-nav {
+        gap: 5px;
+    }
+
+    .painel-nav-link {
+        min-height: 40px;
+        padding: 0 10px;
+        font-size: 12px;
+    }
+
+    .painel-nav-link > span:first-child {
+        font-size: 17px;
     }
 }

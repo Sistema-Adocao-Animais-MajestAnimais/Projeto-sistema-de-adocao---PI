@@ -42,7 +42,8 @@
         <form id="cadastro-form"
               class="cadastro-form"
               method="post"
-              action="{% url 'cadastro_usuario' %}">
+              action="{% url 'cadastro_usuario' %}"
+              novalidate>
 
             {% csrf_token %}
 
@@ -61,12 +62,11 @@
                            value="{{ form.nome.value|default:'' }}"
                            autocomplete="name"
                            minlength="3"
-                           maxlength="150"
-                           required>
+                           maxlength="150">
                 </div>
-                {% for erro in form.nome.errors %}
-                    <small class="campo-erro">{{ erro }}</small>
-                {% endfor %}
+                <div class="campo-erro">
+                    {{ form.nome.errors }}
+                </div>
             </div>
 
             <div class="cadastro-campo">
@@ -84,13 +84,11 @@
                            placeholder="Digite seu CPF"
                            inputmode="numeric"
                            autocomplete="off"
-                           maxlength="14"
-                           required>
+                           maxlength="14">
                 </div>
-                <small class="campo-erro" id="cpf-erro" aria-live="polite"></small>
-                {% for erro in form.cpf.errors %}
-                    <small class="campo-erro">{{ erro }}</small>
-                {% endfor %}
+                <div class="campo-erro" id="cpf-erro" aria-live="polite">
+                    {{ form.cpf.errors }}
+                </div>
             </div>
 
             <div class="cadastro-campo">
@@ -107,12 +105,11 @@
                            value="{{ form.email.value|default:'' }}"
                            placeholder="Digite seu e-mail"
                            autocomplete="email"
-                           maxlength="254"
-                           required>
+                           maxlength="254">
                 </div>
-                {% for erro in form.email.errors %}
-                    <small class="campo-erro">{{ erro }}</small>
-                {% endfor %}
+                <div class="campo-erro">
+                    {{ form.email.errors }}
+                </div>
             </div>
 
             <div class="cadastro-campo">
@@ -128,8 +125,7 @@
                            name="senha"
                            placeholder="Digite sua senha"
                            autocomplete="new-password"
-                           minlength="8"
-                           required>
+                           minlength="8">
 
                     <button type="button"
                             class="cadastro-ver-senha"
@@ -143,9 +139,9 @@
                     </button>
                 </div>
                 <small class="campo-ajuda">Use pelo menos 8 caracteres.</small>
-                {% for erro in form.senha.errors %}
-                    <small class="campo-erro">{{ erro }}</small>
-                {% endfor %}
+                <div class="campo-erro">
+                    {{ form.senha.errors }}
+                </div>
             </div>
 
             <div class="cadastro-campo">
@@ -161,8 +157,7 @@
                            name="confirmar_senha"
                            placeholder="Confirme sua senha"
                            autocomplete="new-password"
-                           minlength="8"
-                           required>
+                           minlength="8">
 
                     <button type="button"
                             class="cadastro-ver-senha"
@@ -175,10 +170,9 @@
                         </svg>
                     </button>
                 </div>
-                <small class="campo-erro" id="senha-erro" aria-live="polite"></small>
-                {% for erro in form.confirmar_senha.errors %}
-                    <small class="campo-erro">{{ erro }}</small>
-                {% endfor %}
+                <div class="campo-erro" id="senha-erro" aria-live="polite">
+                    {{ form.confirmar_senha.errors }}
+                </div>
             </div>
 
             <p class="cadastro-mensagem"
@@ -203,5 +197,5 @@
 {% endblock %}
 
 {% block extra_js %}
-<script src="{% static 'js/cadastro.js' %}" defer></script>
+<script src="{% static 'usuarios/js/cadastro.js' %}" defer></script>
 {% endblock %}
