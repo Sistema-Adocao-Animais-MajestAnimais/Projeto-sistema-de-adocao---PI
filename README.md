@@ -1,4 +1,4 @@
-<img width="1872" height="2376" alt="image" src="https://github.com/user-attachments/assets/2570e2e1-e6c3-45b0-8fa6-ca4447bded16" /><h1 align="center">🐾 MajestAnimais</h1>
+<h1 align="center">🐾 MajestAnimais</h1>
 
 <p align="center">
   <strong>Plataforma Web de Adoção e Conexão entre Pessoas e ONGs de adoção de Animais</strong>
@@ -103,7 +103,7 @@ Nesta seção serão apresentadas capturas de tela das principais interfaces do 
 
 - Página inicial.
 ![Página principal do sistema](prints/pagina-principal.png)
-  
+
 - Tela de login.
 ![Página de login do sistema](prints/login.png)
   
