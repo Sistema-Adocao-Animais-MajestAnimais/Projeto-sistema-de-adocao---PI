@@ -1,7 +1,7 @@
 <h1 align="center">🐾 MajestAnimais</h1>
 
 <p align="center">
-  <strong>Plataforma Web de Adoção e Conexão entre Pessoas e ONGs de adoção a Animal</strong>
+  <strong>Plataforma Web de Adoção e Conexão entre Pessoas e ONGs de adoção de Animais</strong>
 </p>
 
 <p align="center">
@@ -49,13 +49,13 @@ A proposta também busca facilitar a divulgação do trabalho das instituições
 
 **Status:** Etapa de finalização e documentação.
 
-O projeto encontra-se em sua etapa de conclusão, com desenvolvimento das funcionalidades, ajustes na aplicação e finalização da documentação técnica.
+O projeto encontra-se em sua etapa final, com desenvolvimento das funcionalidades, aplicação e finalização da documentação técnica.
 
 ---
 
 ##  Funcionalidades
 
-O MajestAnimais reúne funcionalidades destinadas aos usuários e às instituições de proteção animal.
+O MajestAnimais reúne funcionalidades destinadas aos usuários e com instituições de proteção animal.
 
 ###  Gerenciamento de Usuários
 
@@ -65,7 +65,7 @@ O MajestAnimais reúne funcionalidades destinadas aos usuários e às instituiç
 
 ###  Gerenciamento de Animais
 
-- Cadastro de animais pelas instituições.
+- Cadastro de animais.
 - Edição e exclusão de animais cadastrados.
 - Visualização dos animais disponíveis para adoção.
 - Consulta às informações e características dos animais.
@@ -83,7 +83,6 @@ O MajestAnimais reúne funcionalidades destinadas aos usuários e às instituiç
 - Solicitação de visitas para conhecer os animais.
 - Seleção de data e horário.
 - Organização dos agendamentos.
-- Controle das solicitações de visitas.
 
 ###  Comunicação
 
@@ -151,7 +150,6 @@ Abra o terminal e execute:
 
 ```bash
 git clone https://github.com/guilherme-elias-39/Projeto-sistema-de-adocao---PI.git
-
 
 ---
 
