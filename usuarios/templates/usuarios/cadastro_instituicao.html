@@ -34,7 +34,8 @@
             <form class="cadastro-ong-form"
                   id="cadastro-ong-form"
                   method="post"
-                  action="{% url 'cadastro_instituicao' %}">
+                  action="{% url 'cadastro_instituicao' %}"
+                  novalidate>
 
                 {% csrf_token %}
 
@@ -74,13 +75,12 @@
                                placeholder="Digite o nome da ONG"
                                maxlength="150"
                                autocomplete="organization"
-                               value="{{ form.nome_instituicao.value|default:'' }}"
-                               required>
+                               value="{{ form.nome_instituicao.value|default:'' }}">
                     </div>
 
-                    {% for error in form.nome_instituicao.errors %}
-                        <small class="ong-erro">{{ error }}</small>
-                    {% endfor %}
+                    <div class="ong-erro">
+                        {{ form.nome_instituicao.errors }}
+                    </div>
                 </div>
 
                 <!-- CNPJ -->
@@ -102,13 +102,12 @@
                                inputmode="numeric"
                                maxlength="18"
                                autocomplete="off"
-                               value="{{ form.cnpj.value|default:'' }}"
-                               required>
+                               value="{{ form.cnpj.value|default:'' }}">
                     </div>
 
-                    {% for error in form.cnpj.errors %}
-                        <small class="ong-erro" id="cnpj-erro">{{ error }}</small>
-                    {% endfor %}
+                    <div class="ong-erro" id="cnpj-erro">
+                        {{ form.cnpj.errors }}
+                    </div>
                 </div>
 
                 <!-- E-MAIL -->
@@ -129,13 +128,12 @@
                                placeholder="exemplo@ong.com.br"
                                maxlength="150"
                                autocomplete="email"
-                               value="{{ form.email.value|default:'' }}"
-                               required>
+                               value="{{ form.email.value|default:'' }}">
                     </div>
 
-                    {% for error in form.email.errors %}
-                        <small class="ong-erro" id="email-erro">{{ error }}</small>
-                    {% endfor %}
+                    <div class="ong-erro">
+                        {{ form.email.errors }}
+                    </div>
                 </div>
 
                 <!-- TELEFONE -->
@@ -166,13 +164,12 @@
                                placeholder="(00) 00000-0000"
                                maxlength="20"
                                autocomplete="tel"
-                               value="{{ form.telefone.value|default:'' }}"
-                               required>
+                               value="{{ form.telefone.value|default:'' }}">
                     </div>
 
-                    {% for error in form.telefone.errors %}
-                        <small class="ong-erro" id="telefone-erro">{{ error }}</small>
-                    {% endfor %}
+                    <div class="ong-erro">
+                        {{ form.telefone.errors }}
+                    </div>
                 </div>
 
                 <!-- CIDADE -->
@@ -193,13 +190,12 @@
                                placeholder="Digite a cidade da instituição"
                                maxlength="100"
                                autocomplete="address-level2"
-                               value="{{ form.cidade.value|default:'' }}"
-                               required>
+                               value="{{ form.cidade.value|default:'' }}">
                     </div>
 
-                    {% for error in form.cidade.errors %}
-                        <small class="ong-erro">{{ error }}</small>
-                    {% endfor %}
+                    <div class="ong-erro">
+                        {{ form.cidade.errors }}
+                    </div>
                 </div>
 
                 <!-- ENDEREÇO -->
@@ -221,13 +217,12 @@
                                placeholder="Digite o endereço completo"
                                maxlength="200"
                                autocomplete="street-address"
-                               value="{{ form.endereco.value|default:'' }}"
-                               required>
+                               value="{{ form.endereco.value|default:'' }}">
                     </div>
 
-                    {% for error in form.endereco.errors %}
-                        <small class="ong-erro">{{ error }}</small>
-                    {% endfor %}
+                    <div class="ong-erro">
+                        {{ form.endereco.errors }}
+                    </div>
                 </div>
 
                 <!-- DESCRIÇÃO -->
@@ -250,17 +245,16 @@
                                   name="descricao"
                                   placeholder="Conte um pouco sobre a ONG"
                                   rows="3"
-                                  maxlength="1000"
-                                  required>{{ form.descricao.value|default:'' }}</textarea>
+                                  maxlength="1000">{{ form.descricao.value|default:'' }}</textarea>
                     </div>
 
                     <small class="ong-contador">
                         <span id="descricao-contagem">0</span>/1000 caracteres
                     </small>
 
-                    {% for error in form.descricao.errors %}
-                        <small class="ong-erro">{{ error }}</small>
-                    {% endfor %}
+                    <div class="ong-erro">
+                        {{ form.descricao.errors }}
+                    </div>
                 </div>
 
                 <!-- MENSAGEM DE ERRO -->
@@ -281,6 +275,6 @@
     </section>
 </main>
 
-<script src="{% static 'js/cadastro_instituicao.js' %}" defer></script>
+<script src="{% static 'usuarios/js/cadastro_instituicao.js' %}" defer></script>
 
 {% endblock %}

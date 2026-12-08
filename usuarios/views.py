@@ -1,6 +1,6 @@
 from django.shortcuts import render, redirect
 from django.contrib import messages
-from django.contrib.auth import get_user_model
+from django.contrib.auth import get_user_model, login, logout
 from django.contrib.auth.decorators import login_required
 from django.db import IntegrityError
 from consultas.models import Instituicao
@@ -21,13 +21,15 @@ def cadastro_usuario(request):
             dados = form.cleaned_data
 
             try:
-                Usuario.objects.create_user(
+                usuario_criado = Usuario.objects.create_user(
                     username=dados['email'],
                     nome=dados['nome'],
                     cpf=dados['cpf'],
                     email=dados['email'],
                     password=dados['senha']
                 )
+
+                login(request, usuario_criado)
 
             except IntegrityError:
                 form.add_error(
@@ -95,7 +97,7 @@ def cadastro_instituicao(request):
         {'form': form}
     )
 
-@login_required
+@login_required(login_url='login')
 def perfil_usuario(request):
     usuario = request.user
 
@@ -123,3 +125,7 @@ def perfil_usuario(request):
         'form': form,
         'mensagem': mensagem,
     })
+
+def logout_usuario(request):
+    logout(request)
+    return redirect('login')
