@@ -8,7 +8,7 @@
   O MajestAnimais é uma plataforma web desenvolvida para facilitar o processo de adoção responsável de animais, aproximando pessoas interessadas em adotar de instituições de proteção animal (ONGs).
 </p>
 
----
+--- 
 
 ##  Índice
 
@@ -271,25 +271,78 @@ A organização principal do projeto segue a estrutura de uma aplicação Django
 ```text
 Projeto-sistema-de-adocao---PI/
 │
+├── agendamentos/
+│   ├── migrations/
+│   ├── static/
+│   ├── templates/
+│   ├── __init__.py
+│   ├── admin.py
+│   ├── apps.py
+│   ├── forms.py
+│   ├── models.py
+│   ├── tests.py
+│   ├── urls.py
+│   └── views.py
+│
 ├── configuracao/
+│   ├── __init__.py
+│   ├── asgi.py
 │   ├── settings.py
 │   ├── urls.py
-│   ├── asgi.py
 │   └── wsgi.py
+│
+├── consultas/
+│   ├── migrations/
+│   ├── static/
+│   ├── templates/
+│   ├── __init__.py
+│   ├── admin.py
+│   ├── apps.py
+│   ├── models.py
+│   ├── tests.py
+│   ├── urls.py
+│   └── views.py
 │
 ├── core/
 │   ├── migrations/
-│   ├── templates/
 │   ├── static/
+│   ├── templates/
+│   ├── __init__.py
+│   ├── admin.py
+│   ├── apps.py
+│   ├── forms.py
 │   ├── models.py
-│   ├── views.py
+│   ├── tests.py
 │   ├── urls.py
-│   └── admin.py
+│   └── views.py
+│
+├── usuarios/
+│   ├── migrations/
+│   ├── static/
+│   ├── templates/
+│   ├── __init__.py
+│   ├── admin.py
+│   ├── apps.py
+│   ├── forms.py
+│   ├── models.py
+│   ├── tests.py
+│   ├── urls.py
+│   └── views.py
 │
 ├── media/
-├── manage.py
+│
+├── prints/
+│
+├── static/
+│
+├── templates/
+│
+├── .gitignore
 ├── db.sqlite3
-└── README.md
+├── interacoes.js
+├── manage.py
+├── README.md
+└── requirements.txt
 ```
 
 
