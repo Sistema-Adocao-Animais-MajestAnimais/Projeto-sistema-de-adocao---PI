@@ -141,7 +141,7 @@
 
                 <div class="profile-menu-divider"></div>
 
-                <a href="{% url 'login' %}"
+                <a href="{% url 'logout' %}"
                     class="profile-menu-item profile-logout"
                     id="logout-button">
 
@@ -510,10 +510,16 @@
                 Cancelar
             </button>
 
+<<<<<<< HEAD
             <form method="POST" action="{% url 'logout' %}">
                 {% csrf_token %}
                 <button type="submit">Sair</button>
             </form>
+=======
+            <a href="{% url 'logout' %}" class="profile-button primary" id="confirm-logout">
+                Sair da conta
+            </a>
+>>>>>>> origin/main
         </div>
     </div>
 </dialog>
@@ -521,5 +527,5 @@
 {% endblock %}
 
 {% block extra_js %}
-<script src="{% static 'core/js/perfil_usuario.js' %}" defer></script>
+<script src="{% static 'usuarios/js/perfil_usuario.js' %}" defer></script>
 {% endblock %}
