@@ -102,6 +102,8 @@ O MajestAnimais reúne funcionalidades destinadas aos usuários e com instituiç
 Nesta seção serão apresentadas capturas de tela das principais interfaces do MajestAnimais, demonstrando a organização visual e o funcionamento das funcionalidades desenvolvidas.
 
 - Página inicial.
+![Página principal do sistema](prints/pagina-principal.png)
+  
 - Tela de login.
 - Cadastro de usuário.
 - Pesquisa de animais.
