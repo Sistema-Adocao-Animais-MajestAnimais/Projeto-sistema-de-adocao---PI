@@ -510,9 +510,10 @@
                 Cancelar
             </button>
 
-            <a href="/logout/" class="profile-button primary" id="confirm-logout">
-                Sair da conta
-            </a>
+            <form method="POST" action="{% url 'logout' %}">
+                {% csrf_token %}
+                <button type="submit">Sair</button>
+            </form>
         </div>
     </div>
 </dialog>

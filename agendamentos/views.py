@@ -97,6 +97,7 @@ def mensagens(request):
     })
 
 
+@login_required(login_url='login')
 def agendamentos(request):
 
     agendamentos = Agendamento.objects.filter(
