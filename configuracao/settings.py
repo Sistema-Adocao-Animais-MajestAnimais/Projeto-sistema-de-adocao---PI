@@ -131,3 +131,7 @@ AUTH_USER_MODEL = 'core.Usuario'
 
 MEDIA_URL = '/media/'
 MEDIA_ROOT = BASE_DIR / 'media'
+
+LOGIN_URL = 'login'
+LOGIN_REDIRECT_URL = 'pagina_principal'
+LOGOUT_REDIRECT_URL = 'login'

@@ -1,14 +1,14 @@
 <h1 align="center">🐾 MajestAnimais</h1>
 
 <p align="center">
-  <strong>Plataforma Web de Adoção e Conexão entre Pessoas e ONGs de adoção a Animal</strong>
+  <strong>Plataforma Web de Adoção e Conexão entre Pessoas e ONGs de adoção de Animais</strong>
 </p>
 
 <p align="center">
   O MajestAnimais é uma plataforma web desenvolvida para facilitar o processo de adoção responsável de animais, aproximando pessoas interessadas em adotar de instituições de proteção animal (ONGs).
 </p>
 
----
+--- 
 
 ##  Índice
 
@@ -49,13 +49,13 @@ A proposta também busca facilitar a divulgação do trabalho das instituições
 
 **Status:** Etapa de finalização e documentação.
 
-O projeto encontra-se em sua etapa de conclusão, com desenvolvimento das funcionalidades, ajustes na aplicação e finalização da documentação técnica.
+O projeto encontra-se em sua etapa final, com desenvolvimento das funcionalidades, aplicação e finalização da documentação técnica.
 
 ---
 
 ##  Funcionalidades
 
-O MajestAnimais reúne funcionalidades destinadas aos usuários e às instituições de proteção animal.
+O MajestAnimais reúne funcionalidades destinadas aos usuários e com instituições de proteção animal.
 
 ###  Gerenciamento de Usuários
 
@@ -65,7 +65,7 @@ O MajestAnimais reúne funcionalidades destinadas aos usuários e às instituiç
 
 ###  Gerenciamento de Animais
 
-- Cadastro de animais pelas instituições.
+- Cadastro de animais.
 - Edição e exclusão de animais cadastrados.
 - Visualização dos animais disponíveis para adoção.
 - Consulta às informações e características dos animais.
@@ -83,7 +83,6 @@ O MajestAnimais reúne funcionalidades destinadas aos usuários e às instituiç
 - Solicitação de visitas para conhecer os animais.
 - Seleção de data e horário.
 - Organização dos agendamentos.
-- Controle das solicitações de visitas.
 
 ###  Comunicação
 
@@ -103,16 +102,43 @@ O MajestAnimais reúne funcionalidades destinadas aos usuários e às instituiç
 Nesta seção serão apresentadas capturas de tela das principais interfaces do MajestAnimais, demonstrando a organização visual e o funcionamento das funcionalidades desenvolvidas.
 
 - Página inicial.
-- Tela de login.
-- Cadastro de usuário.
-- Pesquisa de animais.
-- Pesquisa de instituições.
-- Perfil do animal.
-- Perfil da instituição.
-- Agendamento de visitas.
-- Sistema de mensagens.
-- Notificações.
+![Página principal do sistema](prints/pagina-principal.png)
 
+- Tela de login.
+![Página de login do sistema](prints/login.png)
+  
+- Cadastro de usuário.
+![Página do cadastro do usuário no sistema](prints/cadastro_usuario.png)
+
+- Cadastro de ONGs.
+![Página do cadastro de ONGs no sistema](prints/cadastro_instituicao.png)
+
+- Pesquisa de animais.
+![Página de pesquisa de animais no sistema](prints/pesquisa_pets.png)
+  
+- Pesquisa de instituições.
+![Página de pesquisa de ONGs no sistema](prints/pesquisa_instituicoes.png)
+
+- Perfil do animal.
+![Página de perfil do animal no sistema](prints/perfil-animal_3.png)
+
+- Perfil da instituição.
+![Página de perfil da ONG no sistema](prints/perfil_ong_4.png)
+
+- Agendamento de visitas.
+![Página de agendamento de visita](prints/agendar-visita_3.png)
+
+- Visualização de agendamentos.
+![Página de visualizar os agendamentos de visita](prints/agendamentos.png)
+
+- Perfil do usuário.
+![Página de perfil do usuário no sistema](prints/perfil_usuario.png)
+
+- Sistema de mensagens.
+![Página de mensagem](prints/mensagens__ong=4.png)
+
+- Notificações.
+![Página de notificações](prints/notificacoes.png)
 ---
 
 ##  Tecnologias Utilizadas
@@ -151,7 +177,6 @@ Abra o terminal e execute:
 
 ```bash
 git clone https://github.com/guilherme-elias-39/Projeto-sistema-de-adocao---PI.git
-
 
 ---
 
@@ -246,25 +271,78 @@ A organização principal do projeto segue a estrutura de uma aplicação Django
 ```text
 Projeto-sistema-de-adocao---PI/
 │
+├── agendamentos/
+│   ├── migrations/
+│   ├── static/
+│   ├── templates/
+│   ├── __init__.py
+│   ├── admin.py
+│   ├── apps.py
+│   ├── forms.py
+│   ├── models.py
+│   ├── tests.py
+│   ├── urls.py
+│   └── views.py
+│
 ├── configuracao/
+│   ├── __init__.py
+│   ├── asgi.py
 │   ├── settings.py
 │   ├── urls.py
-│   ├── asgi.py
 │   └── wsgi.py
+│
+├── consultas/
+│   ├── migrations/
+│   ├── static/
+│   ├── templates/
+│   ├── __init__.py
+│   ├── admin.py
+│   ├── apps.py
+│   ├── models.py
+│   ├── tests.py
+│   ├── urls.py
+│   └── views.py
 │
 ├── core/
 │   ├── migrations/
-│   ├── templates/
 │   ├── static/
+│   ├── templates/
+│   ├── __init__.py
+│   ├── admin.py
+│   ├── apps.py
+│   ├── forms.py
 │   ├── models.py
-│   ├── views.py
+│   ├── tests.py
 │   ├── urls.py
-│   └── admin.py
+│   └── views.py
+│
+├── usuarios/
+│   ├── migrations/
+│   ├── static/
+│   ├── templates/
+│   ├── __init__.py
+│   ├── admin.py
+│   ├── apps.py
+│   ├── forms.py
+│   ├── models.py
+│   ├── tests.py
+│   ├── urls.py
+│   └── views.py
 │
 ├── media/
-├── manage.py
+│
+├── prints/
+│
+├── static/
+│
+├── templates/
+│
+├── .gitignore
 ├── db.sqlite3
-└── README.md
+├── interacoes.js
+├── manage.py
+├── README.md
+└── requirements.txt
 ```
 
 
